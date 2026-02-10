@@ -114,7 +114,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",      # Next.js dev server
         "http://127.0.0.1:3000",
-        "http://localhost:3001",      # Alternate port
+        "https://ppe-complience-detection.vercel.app"     # Alternate port
     ],
     allow_credentials=True,
     allow_methods=["*"],
